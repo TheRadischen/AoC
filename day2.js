@@ -8,9 +8,5 @@ let input = `roygbvroygbvroygbv`
   console.log("part1",pos)
   
   // part 2
-  let m = {"r":0,"o":0,"y":0,"g":0,"b":0,"v":0}
-  input.split("").forEach(c=>{m[c] += 1})
-  let res = 0
-  for(let p in m){res += m[p] * 6}
-  console.log("part2",res - 5) 
+  console.log(input.length * 6 - 5)
 }
