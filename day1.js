@@ -28,7 +28,7 @@
     c = c.filter(e=>e.n).sort((l,r)=>{return l.i - r.i})
     console.log(c[0].n*c[1].n*c[2].n)
     //part 2
-    c.sort((l,r)=>{return r.i - l.i})
+    c.reverse()
     console.log(c[0].n*c[1].n*c[2].n)
 
 }
