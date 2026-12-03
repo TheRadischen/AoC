@@ -57,7 +57,7 @@
           }
       }
     }
-    console.timeEnd()
     console.log(square)
+    console.timeEnd()
   }
 }
